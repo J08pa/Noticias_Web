@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Noticias con una API</title>
+  </head>
+  <body>
+    <div id="pantallaInicio">Noticias con una API</div>
+    <div id="contenido">
+      <header>
+        <nav id="menu_superior">
+          <span>WORLDNEWS 100</span>
+          <ul class="menu">
+            <li><a href="#api1">Noticias Deportes</a></li>
+            <li><a href="#api2">Noticias Tecnología</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <h1>La web de noticias favorita</h1>
+        <div class="secciones">
+          <section class="noticias" id="api1">
+            <h2>Deportes</h2>
+            <div class="contenedor" id="contenedor1"></div>
+            <button class="btn" id="btn1">Recargar</button>
+          </section>
+          <section class="noticias" id="api2">
+            <h2>Tecnología</h2>
+            <div class="contenedor" id="contenedor2"></div>
+            <button class="btn" id="btn2">Recargar</button>
+          </section>
+        </div>
+      </main>
+      <footer id="pie_pagina">
+        <p>José Guadalupe Pantoja</p>
+        <p>jose@correo.com</p>
+      </footer>
+    </div>
+  </body>
+  <script src="js/scriptjs.js"></script>
+</html>
